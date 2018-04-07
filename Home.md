@@ -1,5 +1,3 @@
-![s](https://drive.google.com/file/d/1qn81KSz3tEjXI1htyQ5EGldV5CFj-Wgh/view?usp=sharing)![](https://drive.google.com/file/d/1qn81KSz3tEjXI1htyQ5EGldV5CFj-Wgh/view?usp=sharing)
-
 
 Консольное приложение “Collector”.                                                      
 Запускается как служба в фоновом режиме на клиентах и на сервере.            

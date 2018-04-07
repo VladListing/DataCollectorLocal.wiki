@@ -1,3 +1,5 @@
+![](https://drive.google.com/open?id=1qn81KSz3tEjXI1htyQ5EGldV5CFj-Wgh)
+
 Консольное приложение “Collector”.                                                      
 Запускается как служба в фоновом режиме на клиентах и на сервере.            
 Сбор на сервер (personal computer , PC-4) информации  о  состоянии  свободного места                      
@@ -6,4 +8,3 @@
 осталось менее установленного лимита, сервер (PC-4) формирует информацию об этом и 
 выводит ее в окне уведомлений (notification).                  
 
-![](https://drive.google.com/open?id=1qn81KSz3tEjXI1htyQ5EGldV5CFj-Wgh)
